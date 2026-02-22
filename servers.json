@@ -1,6 +1,10 @@
 {
   "servers": [
     {
+      "name": "self server",
+      "address": "https://anisette-v3-server-e5dk.onrender.com"
+    },
+    {
       "name": "SideStore",
       "address": "https://ani.sidestore.io"
     },
